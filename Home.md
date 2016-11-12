@@ -1,11 +1,12 @@
 #Creating Donor Year statements from Quickbooks Non-Profit
 
-Quickbooks does not do a complete job of creating donor statements.  There are some solutions you can buy out on the web.  I decided to write a program to create statements this year.  You start by creating a sales report in Quickbooks and saving it as a CSV file.  You also create a MS Word template file that is used to create the letter for each donor.  An example is included as a starting point for you.  You need to edit the template by entering your return address, and signature.  You can also add your logo.  The program does the rest.  
+Quickbooks does not do a complete job of creating donor statements.  There are some solutions you can buy out on the web.  I decided to write a program to create statements this year.  You start by creating a sales report in Quickbooks and saving it as a CSV file.  You also create a MS Word template file that is used to create the letter for each donor.  An example is included as a starting point for you.  You need to edit the template by entering your return address, and signature.  You can also add your logo.  The program does the rest.  More information is available in the PDF that is included with the release
+> [Latest Release](https://github.com/ASM-SW/DonorStatement/releases/latest)
 
-I originally wrote this for the year end statement.  I have already used it to send out a thank you letter for a special fund raising event.  
+I originally wrote this for the year end statement.  I have already used it to send out a thank you letter for a special fund raising event.
 
-##Requirements   
-Before running the program, you need to install Microsoft .Net Framework 4.6.  There is a good chance that this is already installed on your PC.  If it isn’t installed the program won’t run and will give you an error that may not tell you what the real problem is.  You can download and install form Microsoft:
+##System Requirements   
+Before running the program, you need to install Microsoft .Net Framework 4.6.  There is a good chance that this is already installed on your PC.  If it isn’t installed the program won’t run and will give you an error message that won't tell you what the real problem is.  You can download and install .NET form Microsoft:
 https://www.microsoft.com/en-us/download/details.aspx?id=49981
 
 ## Tested Configuration
