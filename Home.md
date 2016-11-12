@@ -6,8 +6,8 @@ Quickbooks does not do a complete job of creating donor statements.  There are s
 This program may be used to generate year end statements, thank you letters for specific donations, etc.
 
 ##System Requirements   
-Before running the program, you need to install Microsoft .Net Framework 4.6.  There is a good chance that this is already installed on your PC.  If it isn’t installed the program won’t run and will give you an error message that won't tell you what the real problem is.  You can download and install .NET form Microsoft:
-https://www.microsoft.com/en-us/download/details.aspx?id=49981
+* _[Microsoft .Net Framework 4.6](https://www.microsoft.com/en-us/download/details.aspx?id=49981)_. There is a good chance that this is already installed on your PC.  If it isn’t installed the program won’t run and will give you an error message that won't tell you what the real problem is. 
+* Microsoft Word
 
 ## Tested Configuration
 I tested it with a CSV report generated form Quickbooks 2016 and Word 2016.  The documentation on the Microsoft website leads me to believe that it should work with Word 2013 and later.  Word must be installed on your local computer.  Any CSV report with the correct column headings can be used.
