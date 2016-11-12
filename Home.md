@@ -1,6 +1,6 @@
-#Creating Donor Year statements from Quickbooks 
+#Creating Donor Year statements from Quickbooks Non-Profit
 
-If you are using Quickbooks you have probably figured out that Quickbooks does not do a complete job of creating donor statements.  There are some solutions you can buy out on the web.  I decided to write a program to create statements this year.  You start by creating a sales report in Quickbooks and saving it as a CSV file.  You also create a word template file that is used to create the letter for each donor.  An example is included as a starting point for you.  You need to edit the template by entering your return address, and signature.  You can also add your logo.  The program does the rest.  
+Quickbooks you have probably figured out that Quickbooks does not do a complete job of creating donor statements.  There are some solutions you can buy out on the web.  I decided to write a program to create statements this year.  You start by creating a sales report in Quickbooks and saving it as a CSV file.  You also create a word template file that is used to create the letter for each donor.  An example is included as a starting point for you.  You need to edit the template by entering your return address, and signature.  You can also add your logo.  The program does the rest.  
 I originally wrote this for the year end statement.  I have already used it to send out a thank you letter for a special fund raising event.  
 
 ##Requirements   
